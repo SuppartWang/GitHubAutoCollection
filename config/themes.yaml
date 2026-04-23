@@ -2,6 +2,7 @@ themes:
   robotics:
     name: "🤖 机器人"
     description: "机器人技术、ROS、SLAM、机械臂、人形机器人等相关开源项目合集"
+    target_repo: "robotics-collection"
     search_queries:
       - "robotics"
       - "robot"

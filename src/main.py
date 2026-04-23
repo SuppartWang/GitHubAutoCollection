@@ -22,7 +22,94 @@ def load_config(config_path: str = "config/themes.yaml") -> dict:
         return yaml.safe_load(f)
 
 
-def process_theme(theme_id: str, theme_config: dict, github: GitHubAPI, manager: CollectionManager, limit: int = 0) -> int:
+def get_github_username(github: GitHubAPI) -> str:
+    """获取当前 GitHub 用户名"""
+    user = github._request("GET", "/user")
+    if user and "login" in user:
+        return user["login"]
+    return ""
+
+
+def push_to_remote_repo(
+    github: GitHubAPI,
+    theme_id: str,
+    theme_config: dict,
+    manager: CollectionManager,
+) -> bool:
+    """
+    将生成的合集推送到指定的远程 GitHub 仓库。
+    如果仓库不存在，自动创建。
+    """
+    target_repo = theme_config.get("target_repo")
+    if not target_repo:
+        print("No target_repo configured, skipping remote push.")
+        return False
+
+    # 解析 owner/repo
+    if "/" in target_repo:
+        owner, repo_name = target_repo.split("/", 1)
+    else:
+        owner = get_github_username(github)
+        repo_name = target_repo
+
+    if not owner:
+        print("Could not determine GitHub owner. Skipping remote push.")
+        return False
+
+    full_repo = f"{owner}/{repo_name}"
+    print(f"\nStep 5: Pushing collection to remote repo: {full_repo}")
+
+    # 检查仓库是否存在
+    if not github.repo_exists(owner, repo_name):
+        print(f"  Repository {full_repo} does not exist. Creating...")
+        created = github.create_repository(
+            name=repo_name,
+            description=theme_config.get("description", f"Auto-generated collection for {theme_id}"),
+            private=False,
+            auto_init=True,
+        )
+        if not created:
+            print(f"  Failed to create repository {full_repo}.")
+            return False
+        print(f"  Repository created: {created.get('html_url')}")
+
+    # 读取生成的文件
+    theme_dir = os.path.join(manager.themes_dir, theme_id)
+    readme_path = os.path.join(theme_dir, "README.md")
+    metadata_path = os.path.join(theme_dir, "metadata.json")
+
+    files_to_push = {}
+    if os.path.exists(readme_path):
+        with open(readme_path, "r", encoding="utf-8") as f:
+            files_to_push["README.md"] = f.read()
+    if os.path.exists(metadata_path):
+        with open(metadata_path, "r", encoding="utf-8") as f:
+            files_to_push["metadata.json"] = f.read()
+
+    if not files_to_push:
+        print("No files to push.")
+        return False
+
+    # 推送
+    now = datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
+    commit_msg = f"Auto-update collection - {theme_config.get('name', theme_id)} ({now})"
+    ok = github.push_files(owner, repo_name, files_to_push, commit_msg)
+
+    if ok:
+        print(f"  Successfully pushed to https://github.com/{full_repo}")
+    else:
+        print(f"  Failed to push some files to {full_repo}.")
+    return ok
+
+
+def process_theme(
+    theme_id: str,
+    theme_config: dict,
+    github: GitHubAPI,
+    manager: CollectionManager,
+    limit: int = 0,
+    push_remote: bool = True,
+) -> int:
     """处理单个主题，返回收录项目数"""
     print(f"\n{'='*60}")
     print(f"Processing theme: {theme_config.get('name', theme_id)}")
@@ -93,7 +180,12 @@ def process_theme(theme_id: str, theme_config: dict, github: GitHubAPI, manager:
     desc_generator = DescriptionGenerator()
     total = manager.update_collection(theme_id, theme_config, categorized, desc_generator)
 
-    print(f"\nCollection updated: {total} projects in themes/{theme_id}/README.md")
+    print(f"\nCollection updated locally: {total} projects in themes/{theme_id}/")
+
+    # 5. 推送到远程仓库
+    if push_remote:
+        push_to_remote_repo(github, theme_id, theme_config, manager)
+
     return total
 
 

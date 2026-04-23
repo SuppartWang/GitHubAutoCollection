@@ -143,6 +143,97 @@ class GitHubAPI:
         data = self._request("GET", f"/repos/{owner}/{repo}/commits", params={"per_page": per_page})
         return data or []
 
+    def repo_exists(self, owner: str, repo: str) -> bool:
+        """检查仓库是否存在"""
+        response = self.session.head(f"{self.BASE_URL}/repos/{owner}/{repo}")
+        self._handle_rate_limit(response)
+        return response.status_code == 200
+
+    def get_repo_info(self, owner: str, repo: str) -> Optional[Dict[str, Any]]:
+        """获取仓库信息"""
+        return self._request("GET", f"/repos/{owner}/{repo}")
+
+    def create_repository(
+        self,
+        name: str,
+        description: str = "",
+        private: bool = False,
+        has_issues: bool = True,
+        has_wiki: bool = False,
+        auto_init: bool = True,
+    ) -> Optional[Dict[str, Any]]:
+        """
+        创建新的 GitHub 仓库 (个人仓库)
+        需要 token 有 'repo' 或 'public_repo' 权限
+        """
+        payload = {
+            "name": name,
+            "description": description,
+            "private": private,
+            "has_issues": has_issues,
+            "has_wiki": has_wiki,
+            "auto_init": auto_init,
+        }
+        return self._request("POST", "/user/repos", json=payload)
+
+    def get_file_sha(self, owner: str, repo: str, path: str, branch: str = "main") -> Optional[str]:
+        """获取仓库中文件的 SHA（用于更新）"""
+        data = self._request("GET", f"/repos/{owner}/{repo}/contents/{path}", params={"ref": branch})
+        if data and isinstance(data, dict):
+            return data.get("sha")
+        return None
+
+    def push_file(
+        self,
+        owner: str,
+        repo: str,
+        path: str,
+        content: str,
+        message: str,
+        branch: str = "main",
+    ) -> bool:
+        """
+        推送/更新单个文件到指定仓库（使用 GitHub Contents API）
+        """
+        import base64
+        encoded = base64.b64encode(content.encode("utf-8")).decode("utf-8")
+
+        payload = {
+            "message": message,
+            "content": encoded,
+            "branch": branch,
+        }
+
+        # 如果文件已存在，需要 sha 来更新
+        sha = self.get_file_sha(owner, repo, path, branch)
+        if sha:
+            payload["sha"] = sha
+
+        result = self._request("PUT", f"/repos/{owner}/{repo}/contents/{path}", json=payload)
+        return result is not None and "content" in result
+
+    def push_files(
+        self,
+        owner: str,
+        repo: str,
+        files: Dict[str, str],
+        message: str,
+        branch: str = "main",
+    ) -> bool:
+        """
+        推送多个文件到指定仓库
+        注意：GitHub Contents API 不支持批量，这里逐个推送
+        """
+        all_ok = True
+        for path, content in files.items():
+            ok = self.push_file(owner, repo, path, content, message, branch)
+            if not ok:
+                print(f"⚠️ Failed to push {path}")
+                all_ok = False
+            # 避免触发限流
+            time.sleep(0.5)
+        return all_ok
+
     def search_all_for_theme(
         self,
         queries: List[str],

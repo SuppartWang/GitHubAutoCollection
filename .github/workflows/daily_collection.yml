@@ -2,7 +2,7 @@ name: Daily Collection Update
 
 on:
   schedule:
-    # 每天 UTC 00:00 运行
+    # 每天 UTC 00:00 运行 (北京时间 08:00)
     - cron: '0 0 * * *'
   workflow_dispatch:
     inputs:
@@ -14,8 +14,6 @@ on:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
 
     steps:
       - name: Checkout repository
@@ -33,22 +31,10 @@ jobs:
 
       - name: Run collection
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.REPO_SCOPED_TOKEN }}
         run: |
           if [ -n "${{ github.event.inputs.theme }}" ]; then
             python src/main.py --theme "${{ github.event.inputs.theme }}"
           else
             python src/main.py
-          fi
-
-      - name: Commit and push changes
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add themes/ config/
-          if git diff --cached --quiet; then
-            echo "No changes to commit."
-          else
-            git commit -m "Auto-update collections $(date -u +%Y-%m-%d)"
-            git push
           fi
