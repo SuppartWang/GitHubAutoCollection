@@ -1,0 +1,47 @@
+themes:
+  robotics:
+    name: "🤖 机器人"
+    description: "机器人技术、ROS、SLAM、机械臂、人形机器人等相关开源项目合集"
+    search_queries:
+      - "robotics"
+      - "robot"
+      - "humanoid robot"
+      - "robot arm manipulator"
+      - "ROS robot"
+      - "SLAM"
+      - "mobile robot"
+      - "quadcopter drone"
+    filters:
+      min_stars: 50
+      max_stars: 50000
+      has_readme: true
+      updated_within_days: 730
+    sort: "stars"
+    order: "desc"
+    max_results_per_query: 30
+    categories:
+      - id: humanoid
+        name: "🚶 人形/服务机器人"
+        keywords: ["humanoid", "bipedal", "service robot", "social robot", "companion robot"]
+        description: "双足行走、人形外观、服务交互类机器人项目"
+      - id: manipulator
+        name: "🦾 机械臂/运动控制"
+        keywords: ["manipulator", "robotic arm", "gripper", "kinematics", "dynamics", "force control", "grasping"]
+        description: "机械臂控制、运动学/动力学、抓取操作相关项目"
+      - id: ai_brain
+        name: "🧠 AI / 机器人大脑"
+        keywords: ["SLAM", "navigation", "path planning", "perception", "computer vision", "deep learning", "reinforcement learning", "LLM robot"]
+        description: "感知、SLAM、导航、路径规划、AI 决策等机器人智能相关项目"
+      - id: mobile
+        name: "🚗 移动机器人/自动驾驶"
+        keywords: ["mobile robot", "autonomous", "self-driving", "AGV", "AMR", "UGV", "drone", "quadcopter"]
+        description: "轮式/履带式移动机器人、自动驾驶、无人机等相关项目"
+      - id: home_edu
+        name: "🏠 家用/教育机器人"
+        keywords: ["home robot", "education robot", "toy robot", "stem", "arduino robot", "raspberry pi robot"]
+        description: "面向家庭场景和教育用途的机器人项目"
+      - id: tools_sim
+        name: "🔧 工具/仿真平台"
+        keywords: ["simulation", "simulator", "gazebo", "mujoco", "isaac", "tools", "framework", "middleware", "ROS"]
+        description: "机器人仿真环境、开发框架、中间件和工具链"
+    fallback_category: "📦 其他"

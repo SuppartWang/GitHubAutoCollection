@@ -1,0 +1,1875 @@
+{
+  "projects": {
+    "71583602": {
+      "repo_id": 71583602,
+      "full_name": "Developer-Y/cs-video-courses",
+      "name": "cs-video-courses",
+      "owner": "Developer-Y",
+      "html_url": "https://github.com/Developer-Y/cs-video-courses",
+      "description": "List of Computer Science courses with video lectures.",
+      "stars": 80445,
+      "forks": 11100,
+      "open_issues": 3,
+      "language": null,
+      "topics": [
+        "algorithms",
+        "bioinformatics",
+        "computational-biology",
+        "computational-physics",
+        "computer-architecture",
+        "computer-science",
+        "computer-vision",
+        "database-systems",
+        "databases",
+        "deep-learning",
+        "embedded-systems",
+        "machine-learning",
+        "quantum-computing",
+        "reinforcement-learning",
+        "robotics",
+        "security",
+        "systems",
+        "web-development"
+      ],
+      "created_at": "2016-10-21T17:02:11Z",
+      "updated_at": "2026-04-23T09:55:31Z",
+      "pushed_at": "2026-04-12T17:54:53Z",
+      "license": null,
+      "homepage": "",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 70.0,
+      "key_sentences": [
+        "List of Computer Science courses with video lectures."
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "74627617": {
+      "repo_id": 74627617,
+      "full_name": "commaai/openpilot",
+      "name": "openpilot",
+      "owner": "commaai",
+      "html_url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "stars": 60700,
+      "forks": 10855,
+      "open_issues": 165,
+      "language": "Python",
+      "topics": [
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
+      ],
+      "created_at": "2016-11-24T01:33:30Z",
+      "updated_at": "2026-04-23T09:26:58Z",
+      "pushed_at": "2026-04-23T09:39:10Z",
+      "license": "MIT",
+      "homepage": "https://comma.ai/openpilot",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 85.0,
+      "key_sentences": [
+        "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "280567579": {
+      "repo_id": 280567579,
+      "full_name": "NaiboWang/EasySpider",
+      "name": "EasySpider",
+      "owner": "NaiboWang",
+      "html_url": "https://github.com/NaiboWang/EasySpider",
+      "description": "A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。",
+      "stars": 43726,
+      "forks": 5322,
+      "open_issues": 266,
+      "language": "JavaScript",
+      "topics": [
+        "batch-processing",
+        "batch-script",
+        "code-free",
+        "crawler",
+        "data-collection",
+        "frontend",
+        "gui",
+        "html",
+        "input-parameters",
+        "layman",
+        "parameters",
+        "robotics",
+        "rpa",
+        "scraper",
+        "spider",
+        "visual",
+        "visualization",
+        "visualprogramming",
+        "web",
+        "www"
+      ],
+      "created_at": "2020-07-18T02:41:27Z",
+      "updated_at": "2026-04-23T08:07:55Z",
+      "pushed_at": "2026-04-22T13:59:44Z",
+      "license": "AGPL-3.0",
+      "homepage": "https://www.easyspider.net",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "control": [
+          "PID"
+        ]
+      },
+      "activity_score": 85.0,
+      "key_sentences": [
+        "A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。"
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "54376220": {
+      "repo_id": 54376220,
+      "full_name": "AtsushiSakai/PythonRobotics",
+      "name": "PythonRobotics",
+      "owner": "AtsushiSakai",
+      "html_url": "https://github.com/AtsushiSakai/PythonRobotics",
+      "description": "Python sample codes and textbook for robotics algorithms.",
+      "stars": 29232,
+      "forks": 7254,
+      "open_issues": 35,
+      "language": "Python",
+      "topics": [
+        "algorithm",
+        "animation",
+        "autonomous-driving",
+        "autonomous-navigation",
+        "autonomous-vehicles",
+        "control",
+        "cvxpy",
+        "ekf",
+        "hacktoberfest",
+        "localization",
+        "mapping",
+        "path-planning",
+        "python",
+        "robot",
+        "robotics",
+        "slam"
+      ],
+      "created_at": "2016-03-21T09:34:43Z",
+      "updated_at": "2026-04-23T09:03:18Z",
+      "pushed_at": "2026-04-20T21:59:55Z",
+      "license": "NOASSERTION",
+      "homepage": "https://atsushisakai.github.io/PythonRobotics/",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 80.0,
+      "key_sentences": [
+        "Python sample codes and textbook for robotics algorithms."
+      ],
+      "category": {
+        "category_id": "ai_brain",
+        "category_name": "AI / Robot Brain",
+        "confidence": 0.8,
+        "matched_keywords": [
+          "planning",
+          "SLAM",
+          "navigation"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "712225112": {
+      "repo_id": 712225112,
+      "full_name": "Genesis-Embodied-AI/Genesis",
+      "name": "Genesis",
+      "owner": "Genesis-Embodied-AI",
+      "html_url": "https://github.com/Genesis-Embodied-AI/Genesis",
+      "description": "A generative world for general-purpose robotics & embodied AI learning.",
+      "stars": 28564,
+      "forks": 2674,
+      "open_issues": 116,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2023-10-31T03:33:11Z",
+      "updated_at": "2026-04-23T09:26:06Z",
+      "pushed_at": "2026-04-22T07:00:40Z",
+      "license": "Apache-2.0",
+      "homepage": "https://genesis-world.readthedocs.io",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 85.0,
+      "key_sentences": [
+        "A generative world for general-purpose robotics & embodied AI learning."
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "49935814": {
+      "repo_id": 49935814,
+      "full_name": "littlecodersh/ItChat",
+      "name": "ItChat",
+      "owner": "littlecodersh",
+      "html_url": "https://github.com/littlecodersh/ItChat",
+      "description": "A complete and graceful API for Wechat. 微信个人号接口、微信机器人及命令行微信，三十行即可自定义个人号机器人。",
+      "stars": 26503,
+      "forks": 5639,
+      "open_issues": 304,
+      "language": "Python",
+      "topics": [
+        "api",
+        "itchat",
+        "robot",
+        "wechat"
+      ],
+      "created_at": "2016-01-19T07:49:48Z",
+      "updated_at": "2026-04-23T06:07:27Z",
+      "pushed_at": "2023-09-28T07:46:58Z",
+      "license": "MIT",
+      "homepage": "http://itchat.readthedocs.io",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 60.0,
+      "key_sentences": [
+        "A complete and graceful API for Wechat. 微信个人号接口、微信机器人及命令行微信，三十行即可自定义个人号机器人。"
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "748713144": {
+      "repo_id": 748713144,
+      "full_name": "huggingface/lerobot",
+      "name": "lerobot",
+      "owner": "huggingface",
+      "html_url": "https://github.com/huggingface/lerobot",
+      "description": "🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning",
+      "stars": 23488,
+      "forks": 4328,
+      "open_issues": 646,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2024-01-26T15:50:41Z",
+      "updated_at": "2026-04-23T09:55:42Z",
+      "pushed_at": "2026-04-23T09:49:28Z",
+      "license": "Apache-2.0",
+      "homepage": "https://huggingface.co/docs/lerobot",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 85.0,
+      "key_sentences": [
+        "🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning"
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "57602001": {
+      "repo_id": 57602001,
+      "full_name": "wechaty/wechaty",
+      "name": "wechaty",
+      "owner": "wechaty",
+      "html_url": "https://github.com/wechaty/wechaty",
+      "description": "Conversational RPA SDK for Chatbot Makers. Join our Discord: https://discord.gg/7q8NBZbQzt",
+      "stars": 22693,
+      "forks": 2808,
+      "open_issues": 198,
+      "language": "TypeScript",
+      "topics": [
+        "bot",
+        "chatbot",
+        "conversational-ai",
+        "framework",
+        "qq",
+        "robotics",
+        "wechat",
+        "wechaty",
+        "whatsapp"
+      ],
+      "created_at": "2016-05-01T14:36:45Z",
+      "updated_at": "2026-04-23T09:03:57Z",
+      "pushed_at": "2025-12-21T19:49:52Z",
+      "license": "Apache-2.0",
+      "homepage": "https://wechaty.js.org",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 70.0,
+      "key_sentences": [
+        "Conversational RPA SDK for Chatbot Makers. Join our Discord: https://discord.gg/7q8NBZbQzt"
+      ],
+      "category": {
+        "category_id": "tools_sim",
+        "category_name": "Tools/Simulation",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "framework"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "29078997": {
+      "repo_id": 29078997,
+      "full_name": "dotnet/roslyn",
+      "name": "roslyn",
+      "owner": "dotnet",
+      "html_url": "https://github.com/dotnet/roslyn",
+      "description": "The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs.",
+      "stars": 20379,
+      "forks": 4245,
+      "open_issues": 6156,
+      "language": "C#",
+      "topics": [
+        "csharp",
+        "hacktoberfest",
+        "roslyn",
+        "visual-basic",
+        "visual-studio"
+      ],
+      "created_at": "2015-01-11T02:39:03Z",
+      "updated_at": "2026-04-23T06:46:39Z",
+      "pushed_at": "2026-04-23T07:43:19Z",
+      "license": "MIT",
+      "homepage": "https://docs.microsoft.com/dotnet/csharp/roslyn-sdk/",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "ros": [
+          "ROS",
+          "ros"
+        ]
+      },
+      "activity_score": 85.0,
+      "key_sentences": [
+        "The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs."
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "2278524": {
+      "repo_id": 2278524,
+      "full_name": "hubotio/hubot",
+      "name": "hubot",
+      "owner": "hubotio",
+      "html_url": "https://github.com/hubotio/hubot",
+      "description": "A customizable life embetterment robot.",
+      "stars": 16782,
+      "forks": 3719,
+      "open_issues": 6,
+      "language": "JavaScript",
+      "topics": [
+        "bot",
+        "chat",
+        "hubot"
+      ],
+      "created_at": "2011-08-27T08:30:59Z",
+      "updated_at": "2026-04-21T09:37:16Z",
+      "pushed_at": "2026-03-30T15:31:31Z",
+      "license": "MIT",
+      "homepage": "https://hubotio.github.io/hubot/",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 70.0,
+      "key_sentences": [
+        "A customizable life embetterment robot."
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "365250183": {
+      "repo_id": 365250183,
+      "full_name": "zauberzeug/nicegui",
+      "name": "nicegui",
+      "owner": "zauberzeug",
+      "html_url": "https://github.com/zauberzeug/nicegui",
+      "description": "Create web-based user interfaces with Python. The nice way.",
+      "stars": 15701,
+      "forks": 912,
+      "open_issues": 49,
+      "language": "Python",
+      "topics": [
+        "frontend",
+        "gui",
+        "interaction",
+        "interface",
+        "interfaces",
+        "python",
+        "robotics",
+        "scripting",
+        "toolkit",
+        "webapp",
+        "website"
+      ],
+      "created_at": "2021-05-07T13:55:05Z",
+      "updated_at": "2026-04-23T10:18:34Z",
+      "pushed_at": "2026-04-23T10:18:46Z",
+      "license": "MIT",
+      "homepage": "https://nicegui.io",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 75.0,
+      "key_sentences": [
+        "Create web-based user interfaces with Python. The nice way."
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "7512484": {
+      "repo_id": 7512484,
+      "full_name": "ArduPilot/ardupilot",
+      "name": "ardupilot",
+      "owner": "ArduPilot",
+      "html_url": "https://github.com/ArduPilot/ardupilot",
+      "description": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
+      "stars": 14927,
+      "forks": 20686,
+      "open_issues": 2940,
+      "language": "C++",
+      "topics": [
+        "arducopter",
+        "ardupilot",
+        "arduplane",
+        "ardurover",
+        "ardusub",
+        "autopilot",
+        "auv",
+        "copter",
+        "drone",
+        "dronekit",
+        "mavlink",
+        "plane",
+        "robotics",
+        "ros",
+        "rov",
+        "rover",
+        "sub",
+        "uas",
+        "uav",
+        "ugv"
+      ],
+      "created_at": "2013-01-09T00:58:52Z",
+      "updated_at": "2026-04-23T08:21:16Z",
+      "pushed_at": "2026-04-23T02:17:23Z",
+      "license": "GPL-3.0",
+      "homepage": "http://ardupilot.org/",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "ros": [
+          "ROS",
+          "ros"
+        ]
+      },
+      "activity_score": 85.0,
+      "key_sentences": [
+        "ArduPlane, ArduCopter, ArduRover, ArduSub source"
+      ],
+      "category": {
+        "category_id": "mobile",
+        "category_name": "Mobile Robots/Autonomous",
+        "confidence": 0.8,
+        "matched_keywords": [
+          "UGV",
+          "drone"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "414577657": {
+      "repo_id": 414577657,
+      "full_name": "peng-zhihui/Dummy-Robot",
+      "name": "Dummy-Robot",
+      "owner": "peng-zhihui",
+      "html_url": "https://github.com/peng-zhihui/Dummy-Robot",
+      "description": "我的超迷你机械臂机器人项目。",
+      "stars": 14877,
+      "forks": 3109,
+      "open_issues": 121,
+      "language": "C",
+      "topics": [],
+      "created_at": "2021-10-07T11:42:58Z",
+      "updated_at": "2026-04-23T09:11:02Z",
+      "pushed_at": "2024-03-14T14:02:29Z",
+      "license": null,
+      "homepage": null,
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 60.0,
+      "key_sentences": [
+        "我的超迷你机械臂机器人项目。"
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "1605598": {
+      "repo_id": 1605598,
+      "full_name": "bulletphysics/bullet3",
+      "name": "bullet3",
+      "owner": "bulletphysics",
+      "html_url": "https://github.com/bulletphysics/bullet3",
+      "description": "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.",
+      "stars": 14421,
+      "forks": 3067,
+      "open_issues": 414,
+      "language": "C++",
+      "topics": [
+        "computer-animation",
+        "game-development",
+        "kinematics",
+        "pybullet",
+        "reinforcement-learning",
+        "robotics",
+        "simulation",
+        "simulator",
+        "virtual-reality"
+      ],
+      "created_at": "2011-04-12T18:45:08Z",
+      "updated_at": "2026-04-23T00:26:43Z",
+      "pushed_at": "2025-10-22T02:13:14Z",
+      "license": "NOASSERTION",
+      "homepage": "http://bulletphysics.org",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "simulation": [
+          "PyBullet"
+        ]
+      },
+      "activity_score": 65.0,
+      "key_sentences": [
+        "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc."
+      ],
+      "category": {
+        "category_id": "tools_sim",
+        "category_name": "Tools/Simulation",
+        "confidence": 0.8,
+        "matched_keywords": [
+          "simulator",
+          "simulation"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "108102826": {
+      "repo_id": 108102826,
+      "full_name": "carla-simulator/carla",
+      "name": "carla",
+      "owner": "carla-simulator",
+      "html_url": "https://github.com/carla-simulator/carla",
+      "description": "Open-source simulator for autonomous driving research.",
+      "stars": 13873,
+      "forks": 4536,
+      "open_issues": 1167,
+      "language": "C++",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "autonomous-driving",
+        "autonomous-vehicles",
+        "carla",
+        "carla-simulator",
+        "computer-vision",
+        "cross-platform",
+        "deep-learning",
+        "deep-reinforcement-learning",
+        "imitation-learning",
+        "research",
+        "ros",
+        "self-driving-car",
+        "simulator",
+        "ue4",
+        "unreal-engine-4"
+      ],
+      "created_at": "2017-10-24T09:06:23Z",
+      "updated_at": "2026-04-23T09:22:05Z",
+      "pushed_at": "2026-04-23T09:10:07Z",
+      "license": "MIT",
+      "homepage": "http://carla.org",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "ros": [
+          "ROS",
+          "ros"
+        ]
+      },
+      "activity_score": 85.0,
+      "key_sentences": [
+        "Open-source simulator for autonomous driving research."
+      ],
+      "category": {
+        "category_id": "tools_sim",
+        "category_name": "Tools/Simulation",
+        "confidence": 0.8,
+        "matched_keywords": [
+          "simulator",
+          "ROS"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "3880513": {
+      "repo_id": 3880513,
+      "full_name": "rwaldron/johnny-five",
+      "name": "johnny-five",
+      "owner": "rwaldron",
+      "html_url": "https://github.com/rwaldron/johnny-five",
+      "description": "JavaScript Robotics and IoT programming framework, developed at Bocoup.",
+      "stars": 13407,
+      "forks": 1734,
+      "open_issues": 63,
+      "language": "JavaScript",
+      "topics": [
+        "1-wire",
+        "adc",
+        "arduino",
+        "beaglebone-black",
+        "bluetooth",
+        "chip",
+        "dac",
+        "gpio",
+        "i2c",
+        "intel",
+        "iot",
+        "javascript",
+        "pcduino",
+        "photon",
+        "pwm",
+        "raspberry-pi",
+        "robotics",
+        "serial",
+        "spi",
+        "tessel"
+      ],
+      "created_at": "2012-03-30T20:09:52Z",
+      "updated_at": "2026-04-22T13:37:17Z",
+      "pushed_at": "2023-10-24T22:18:06Z",
+      "license": "NOASSERTION",
+      "homepage": "http://johnny-five.io",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "hardware": [
+          "Arduino"
+        ]
+      },
+      "activity_score": 60.0,
+      "key_sentences": [
+        "JavaScript Robotics and IoT programming framework, developed at Bocoup."
+      ],
+      "category": {
+        "category_id": "home_edu",
+        "category_name": "Home/Education Robots",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "arduino"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "400501136": {
+      "repo_id": 400501136,
+      "full_name": "google-deepmind/mujoco",
+      "name": "mujoco",
+      "owner": "google-deepmind",
+      "html_url": "https://github.com/google-deepmind/mujoco",
+      "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
+      "stars": 13166,
+      "forks": 1461,
+      "open_issues": 327,
+      "language": "C++",
+      "topics": [
+        "mujoco",
+        "physics",
+        "robotics"
+      ],
+      "created_at": "2021-08-27T12:25:48Z",
+      "updated_at": "2026-04-23T10:24:24Z",
+      "pushed_at": "2026-04-23T10:24:21Z",
+      "license": "Apache-2.0",
+      "homepage": "https://mujoco.org",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "simulation": [
+          "Mujoco"
+        ]
+      },
+      "activity_score": 85.0,
+      "key_sentences": [
+        "Multi-Joint dynamics with Contact. A general purpose physics simulator."
+      ],
+      "category": {
+        "category_id": "tools_sim",
+        "category_name": "Tools/Simulation",
+        "confidence": 0.6,
+        "matched_keywords": [
+          "simulator",
+          "mujoco"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "261372860": {
+      "repo_id": 261372860,
+      "full_name": "DLR-RM/stable-baselines3",
+      "name": "stable-baselines3",
+      "owner": "DLR-RM",
+      "html_url": "https://github.com/DLR-RM/stable-baselines3",
+      "description": "PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms. ",
+      "stars": 13142,
+      "forks": 2110,
+      "open_issues": 78,
+      "language": "Python",
+      "topics": [
+        "baselines",
+        "gsde",
+        "gym",
+        "machine-learning",
+        "openai",
+        "python",
+        "pytorch",
+        "reinforcement-learning",
+        "reinforcement-learning-algorithms",
+        "robotics",
+        "sb3",
+        "sde",
+        "stable-baselines",
+        "toolbox"
+      ],
+      "created_at": "2020-05-05T05:52:26Z",
+      "updated_at": "2026-04-23T08:43:23Z",
+      "pushed_at": "2026-04-19T20:19:27Z",
+      "license": "MIT",
+      "homepage": "https://stable-baselines3.readthedocs.io",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "ml_framework": [
+          "PyTorch"
+        ]
+      },
+      "activity_score": 85.0,
+      "key_sentences": [
+        "PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms."
+      ],
+      "category": {
+        "category_id": "ai_brain",
+        "category_name": "AI / Robot Brain",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "reinforcement learning"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "801867971": {
+      "repo_id": 801867971,
+      "full_name": "TianxingChen/Embodied-AI-Guide",
+      "name": "Embodied-AI-Guide",
+      "owner": "TianxingChen",
+      "html_url": "https://github.com/TianxingChen/Embodied-AI-Guide",
+      "description": "[Lumina具身智能社区] 具身智能技术指南 Embodied-AI-Guide",
+      "stars": 13138,
+      "forks": 845,
+      "open_issues": 0,
+      "language": null,
+      "topics": [
+        "embodied",
+        "embodied-ai",
+        "guide",
+        "robot",
+        "robotic",
+        "robotics",
+        "tutorial"
+      ],
+      "created_at": "2024-05-17T04:29:13Z",
+      "updated_at": "2026-04-23T08:49:26Z",
+      "pushed_at": "2026-03-12T18:57:02Z",
+      "license": "NOASSERTION",
+      "homepage": "https://github.com/TianxingChen/Embodied-AI-Guide",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 55.0,
+      "key_sentences": [
+        "[Lumina具身智能社区] 具身智能技术指南 Embodied-AI-Guide"
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "23515024": {
+      "repo_id": 23515024,
+      "full_name": "octalmage/robotjs",
+      "name": "robotjs",
+      "owner": "octalmage",
+      "html_url": "https://github.com/octalmage/robotjs",
+      "description": "Node.js Desktop Automation. ",
+      "stars": 12728,
+      "forks": 993,
+      "open_issues": 12,
+      "language": "C",
+      "topics": [],
+      "created_at": "2014-08-31T14:13:47Z",
+      "updated_at": "2026-04-23T09:48:41Z",
+      "pushed_at": "2026-04-15T18:49:53Z",
+      "license": "MIT",
+      "homepage": "http://robotjs.dev",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 70.0,
+      "key_sentences": [
+        "Node.js Desktop Automation."
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "21273155": {
+      "repo_id": 21273155,
+      "full_name": "robotframework/robotframework",
+      "name": "robotframework",
+      "owner": "robotframework",
+      "html_url": "https://github.com/robotframework/robotframework",
+      "description": "Generic automation framework for acceptance testing and RPA",
+      "stars": 11587,
+      "forks": 2540,
+      "open_issues": 291,
+      "language": "Python",
+      "topics": [
+        "attd",
+        "automation",
+        "bdd",
+        "python",
+        "robotframework",
+        "rpa",
+        "testautomation",
+        "testing"
+      ],
+      "created_at": "2014-06-27T11:10:38Z",
+      "updated_at": "2026-04-23T05:56:10Z",
+      "pushed_at": "2026-04-21T23:08:29Z",
+      "license": "Apache-2.0",
+      "homepage": "http://robotframework.org",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 85.0,
+      "key_sentences": [
+        "Generic automation framework for acceptance testing and RPA"
+      ],
+      "category": {
+        "category_id": "tools_sim",
+        "category_name": "Tools/Simulation",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "framework"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "5298790": {
+      "repo_id": 5298790,
+      "full_name": "PX4/PX4-Autopilot",
+      "name": "PX4-Autopilot",
+      "owner": "PX4",
+      "html_url": "https://github.com/PX4/PX4-Autopilot",
+      "description": "PX4 Autopilot Software",
+      "stars": 11573,
+      "forks": 15347,
+      "open_issues": 1461,
+      "language": "C++",
+      "topics": [
+        "autonomous",
+        "autopilot",
+        "avoidance",
+        "dds",
+        "drone",
+        "dronecode",
+        "drones",
+        "fixed-wing",
+        "mavlink",
+        "mavros",
+        "multicopter",
+        "pixhawk",
+        "px4",
+        "qgroundcontrol",
+        "ros",
+        "ros2",
+        "uas",
+        "uav",
+        "ugv"
+      ],
+      "created_at": "2012-08-04T21:19:36Z",
+      "updated_at": "2026-04-23T07:06:11Z",
+      "pushed_at": "2026-04-23T08:40:28Z",
+      "license": "BSD-3-Clause",
+      "homepage": "https://px4.io",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "ros": [
+          "ROS",
+          "ROS2",
+          "ros",
+          "ros2"
+        ]
+      },
+      "activity_score": 85.0,
+      "key_sentences": [
+        "PX4 Autopilot Software"
+      ],
+      "category": {
+        "category_id": "mobile",
+        "category_name": "Mobile Robots/Autonomous",
+        "confidence": 1.0,
+        "matched_keywords": [
+          "UGV",
+          "autonomous",
+          "drone"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "41331761": {
+      "repo_id": 41331761,
+      "full_name": "autowarefoundation/autoware",
+      "name": "autoware",
+      "owner": "autowarefoundation",
+      "html_url": "https://github.com/autowarefoundation/autoware",
+      "description": "Autoware - the world's leading open-source software project for autonomous driving",
+      "stars": 11401,
+      "forks": 3590,
+      "open_issues": 81,
+      "language": "Dockerfile",
+      "topics": [
+        "autonomous-driving",
+        "autonomous-vehicles",
+        "autoware",
+        "ros",
+        "ros2"
+      ],
+      "created_at": "2015-08-24T23:17:57Z",
+      "updated_at": "2026-04-23T10:15:32Z",
+      "pushed_at": "2026-04-23T09:47:29Z",
+      "license": "Apache-2.0",
+      "homepage": "https://www.autoware.org/",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "ros": [
+          "ROS",
+          "ROS2",
+          "ros",
+          "ros2"
+        ]
+      },
+      "activity_score": 85.0,
+      "key_sentences": [
+        "Autoware - the world's leading open-source software project for autonomous driving"
+      ],
+      "category": {
+        "category_id": "mobile",
+        "category_name": "Mobile Robots/Autonomous",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "autonomous"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "69269563": {
+      "repo_id": 69269563,
+      "full_name": "go-vgo/robotgo",
+      "name": "robotgo",
+      "owner": "go-vgo",
+      "html_url": "https://github.com/go-vgo/robotgo",
+      "description": "RobotGo, Go Native cross-platform RPA, GUI automation, Auto test and Computer use  @vcaesar",
+      "stars": 10692,
+      "forks": 954,
+      "open_issues": 135,
+      "language": "Go",
+      "topics": [
+        "ai",
+        "auto-test",
+        "automation",
+        "c",
+        "computer-use",
+        "go",
+        "golang",
+        "hook",
+        "image",
+        "mouse",
+        "opencv",
+        "robot",
+        "robotgo",
+        "rpa",
+        "window"
+      ],
+      "created_at": "2016-09-26T16:26:56Z",
+      "updated_at": "2026-04-23T07:09:11Z",
+      "pushed_at": "2026-04-17T22:55:49Z",
+      "license": "Apache-2.0",
+      "homepage": "https://atomai.cc",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "ml_framework": [
+          "OpenCV"
+        ]
+      },
+      "activity_score": 80.0,
+      "key_sentences": [
+        "RobotGo, Go Native cross-platform RPA, GUI automation, Auto test and Computer use  @vcaesar"
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "50255244": {
+      "repo_id": 50255244,
+      "full_name": "raulmur/ORB_SLAM2",
+      "name": "ORB_SLAM2",
+      "owner": "raulmur",
+      "html_url": "https://github.com/raulmur/ORB_SLAM2",
+      "description": "Real-Time SLAM for Monocular, Stereo and RGB-D Cameras, with Loop Detection and Relocalization Capabilities",
+      "stars": 10147,
+      "forks": 4755,
+      "open_issues": 804,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2016-01-23T19:46:24Z",
+      "updated_at": "2026-04-23T08:26:30Z",
+      "pushed_at": "2024-05-15T07:48:28Z",
+      "license": "NOASSERTION",
+      "homepage": null,
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 60.0,
+      "key_sentences": [
+        "Real-Time SLAM for Monocular, Stereo and RGB-D Cameras, with Loop Detection and Relocalization Capabilities"
+      ],
+      "category": {
+        "category_id": "ai_brain",
+        "category_name": "AI / Robot Brain",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "SLAM"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "118620583": {
+      "repo_id": 118620583,
+      "full_name": "mozilla/TTS",
+      "name": "TTS",
+      "owner": "mozilla",
+      "html_url": "https://github.com/mozilla/TTS",
+      "description": ":robot: :speech_balloon: Deep learning for Text to Speech  (Discussion forum: https://discourse.mozilla.org/c/tts)",
+      "stars": 10137,
+      "forks": 1325,
+      "open_issues": 38,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "dataset-analysis",
+        "deep-learning",
+        "gantts",
+        "glow-tts",
+        "melgan",
+        "multiband-melgan",
+        "python",
+        "pytorch",
+        "speaker-encoder",
+        "speech",
+        "tacotron",
+        "tacotron2",
+        "tensorflow2",
+        "text-to-speech",
+        "tts",
+        "vocoder"
+      ],
+      "created_at": "2018-01-23T14:22:06Z",
+      "updated_at": "2026-04-22T08:30:40Z",
+      "pushed_at": "2023-11-09T15:37:59Z",
+      "license": "MPL-2.0",
+      "homepage": "",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "ml_framework": [
+          "PyTorch",
+          "TensorFlow"
+        ]
+      },
+      "activity_score": 55.0,
+      "key_sentences": [
+        ":robot: :speech_balloon: Deep learning for Text to Speech  (Discussion forum: https://discourse.mozilla.org/c/tts)"
+      ],
+      "category": {
+        "category_id": "ai_brain",
+        "category_name": "AI / Robot Brain",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "deep learning"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "27703983": {
+      "repo_id": 27703983,
+      "full_name": "StockSharp/StockSharp",
+      "name": "StockSharp",
+      "owner": "StockSharp",
+      "html_url": "https://github.com/StockSharp/StockSharp",
+      "description": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
+      "stars": 9762,
+      "forks": 2124,
+      "open_issues": 10,
+      "language": "C#",
+      "topics": [
+        "algorithmic-trading",
+        "algorithmic-trading-engine",
+        "backtesting",
+        "bitcoins",
+        "broker",
+        "brokers",
+        "c-sharp",
+        "crypto",
+        "cryptocurrency",
+        "finance",
+        "fixprotocol",
+        "forex",
+        "hft-trading",
+        "interactive-brokers",
+        "quantitative-finance",
+        "stocks",
+        "trading",
+        "trading-platform",
+        "trading-robots",
+        "trading-strategies"
+      ],
+      "created_at": "2014-12-08T07:53:44Z",
+      "updated_at": "2026-04-23T09:30:30Z",
+      "pushed_at": "2026-04-20T19:42:06Z",
+      "license": "Apache-2.0",
+      "homepage": "https://stocksharp.com",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 70.0,
+      "key_sentences": [
+        "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options)."
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "193527925": {
+      "repo_id": 193527925,
+      "full_name": "amusi/Deep-Learning-Interview-Book",
+      "name": "Deep-Learning-Interview-Book",
+      "owner": "amusi",
+      "html_url": "https://github.com/amusi/Deep-Learning-Interview-Book",
+      "description": "深度学习面试宝典（含数学、机器学习、深度学习、计算机视觉、自然语言处理和SLAM等方向）",
+      "stars": 8809,
+      "forks": 1375,
+      "open_issues": 10,
+      "language": null,
+      "topics": [
+        "computer-vision",
+        "deep-learning",
+        "interview",
+        "machine-learning",
+        "natural-language-processing",
+        "recommendation-system",
+        "slam"
+      ],
+      "created_at": "2019-06-24T15:06:11Z",
+      "updated_at": "2026-04-22T02:20:53Z",
+      "pushed_at": "2024-04-24T12:09:45Z",
+      "license": null,
+      "homepage": "",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 45.0,
+      "key_sentences": [
+        "深度学习面试宝典（含数学、机器学习、深度学习、计算机视觉、自然语言处理和SLAM等方向）"
+      ],
+      "category": {
+        "category_id": "ai_brain",
+        "category_name": "AI / Robot Brain",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "SLAM"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "104623696": {
+      "repo_id": 104623696,
+      "full_name": "Ewenwan/MVision",
+      "name": "MVision",
+      "owner": "Ewenwan",
+      "html_url": "https://github.com/Ewenwan/MVision",
+      "description": "机器人视觉 移动机器人 VS-SLAM ORB-SLAM2 深度学习目标检测 yolov3 行为检测 opencv  PCL 机器学习 无人驾驶",
+      "stars": 8616,
+      "forks": 2794,
+      "open_issues": 19,
+      "language": "C++",
+      "topics": [
+        "cnn",
+        "deep-learning",
+        "machine-vision",
+        "opencv",
+        "pcl",
+        "robot",
+        "slam"
+      ],
+      "created_at": "2017-09-24T06:25:27Z",
+      "updated_at": "2026-04-22T14:08:26Z",
+      "pushed_at": "2024-07-09T10:25:36Z",
+      "license": null,
+      "homepage": "",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "ml_framework": [
+          "OpenCV",
+          "PCL"
+        ]
+      },
+      "activity_score": 50.0,
+      "key_sentences": [
+        "机器人视觉 移动机器人 VS-SLAM ORB-SLAM2 深度学习目标检测 yolov3 行为检测 opencv  PCL 机器学习 无人驾驶"
+      ],
+      "category": {
+        "category_id": "ai_brain",
+        "category_name": "AI / Robot Brain",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "SLAM"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "280608729": {
+      "repo_id": 280608729,
+      "full_name": "UZ-SLAMLab/ORB_SLAM3",
+      "name": "ORB_SLAM3",
+      "owner": "UZ-SLAMLab",
+      "html_url": "https://github.com/UZ-SLAMLab/ORB_SLAM3",
+      "description": "ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial and Multi-Map SLAM",
+      "stars": 8537,
+      "forks": 3057,
+      "open_issues": 568,
+      "language": "C++",
+      "topics": [
+        "slam-algorithms"
+      ],
+      "created_at": "2020-07-18T07:47:46Z",
+      "updated_at": "2026-04-23T01:46:35Z",
+      "pushed_at": "2024-07-24T08:41:52Z",
+      "license": "GPL-3.0",
+      "homepage": "",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 55.0,
+      "key_sentences": [
+        "ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial and Multi-Map SLAM"
+      ],
+      "category": {
+        "category_id": "ai_brain",
+        "category_name": "AI / Robot Brain",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "SLAM"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "64732358": {
+      "repo_id": 64732358,
+      "full_name": "cartographer-project/cartographer",
+      "name": "cartographer",
+      "owner": "cartographer-project",
+      "html_url": "https://github.com/cartographer-project/cartographer",
+      "description": "Cartographer is a system that provides real-time simultaneous localization and mapping (SLAM) in 2D and 3D across multiple platforms and sensor configurations.",
+      "stars": 7832,
+      "forks": 2327,
+      "open_issues": 241,
+      "language": "C++",
+      "topics": [
+        "localization",
+        "mapping",
+        "robotics",
+        "self-driving",
+        "slam"
+      ],
+      "created_at": "2016-08-02T06:55:43Z",
+      "updated_at": "2026-04-23T03:31:08Z",
+      "pushed_at": "2024-01-05T19:21:01Z",
+      "license": "Apache-2.0",
+      "homepage": "",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 55.0,
+      "key_sentences": [
+        "Cartographer is a system that provides real-time simultaneous localization and mapping (SLAM) in 2D and 3D across multiple platforms and sensor configurations."
+      ],
+      "category": {
+        "category_id": "ai_brain",
+        "category_name": "AI / Robot Brain",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "SLAM"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "62030242": {
+      "repo_id": 62030242,
+      "full_name": "gaoxiang12/slambook",
+      "name": "slambook",
+      "owner": "gaoxiang12",
+      "html_url": "https://github.com/gaoxiang12/slambook",
+      "description": "",
+      "stars": 7407,
+      "forks": 3318,
+      "open_issues": 204,
+      "language": "C++",
+      "topics": [
+        "slam"
+      ],
+      "created_at": "2016-06-27T06:19:11Z",
+      "updated_at": "2026-04-23T00:56:31Z",
+      "pushed_at": "2024-03-22T07:09:47Z",
+      "license": "MIT",
+      "homepage": null,
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 55.0,
+      "key_sentences": [],
+      "category": {
+        "category_id": "ai_brain",
+        "category_name": "AI / Robot Brain",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "SLAM"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "189282896": {
+      "repo_id": 189282896,
+      "full_name": "wesbos/beginner-javascript",
+      "name": "beginner-javascript",
+      "owner": "wesbos",
+      "html_url": "https://github.com/wesbos/beginner-javascript",
+      "description": "Slam Dunk JavaScript",
+      "stars": 6763,
+      "forks": 1655,
+      "open_issues": 70,
+      "language": "HTML",
+      "topics": [],
+      "created_at": "2019-05-29T19:03:46Z",
+      "updated_at": "2026-04-16T08:09:07Z",
+      "pushed_at": "2024-05-15T10:36:47Z",
+      "license": null,
+      "homepage": "https://BeginnerJavaScript.com",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 55.0,
+      "key_sentences": [
+        "Slam Dunk JavaScript"
+      ],
+      "category": {
+        "category_id": "ai_brain",
+        "category_name": "AI / Robot Brain",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "SLAM"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "452327893": {
+      "repo_id": 452327893,
+      "full_name": "ClemensElflein/OpenMower",
+      "name": "OpenMower",
+      "owner": "ClemensElflein",
+      "html_url": "https://github.com/ClemensElflein/OpenMower",
+      "description": "Let's upgrade cheap off-the-shelf robotic mowers to modern, smart RTK GPS based lawn mowing robots!",
+      "stars": 6469,
+      "forks": 375,
+      "open_issues": 18,
+      "language": "C++",
+      "topics": [
+        "arduino",
+        "gps",
+        "landscaping",
+        "lawn-mower",
+        "path-finding",
+        "raspberry-pi",
+        "robomow",
+        "robot",
+        "robotics",
+        "ros",
+        "rtk"
+      ],
+      "created_at": "2022-01-26T15:24:24Z",
+      "updated_at": "2026-04-22T19:47:44Z",
+      "pushed_at": "2025-05-09T09:47:29Z",
+      "license": "NOASSERTION",
+      "homepage": "",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "ros": [
+          "ROS",
+          "ros"
+        ],
+        "hardware": [
+          "Arduino"
+        ]
+      },
+      "activity_score": 50.0,
+      "key_sentences": [
+        "Let's upgrade cheap off-the-shelf robotic mowers to modern, smart RTK GPS based lawn mowing robots!"
+      ],
+      "category": {
+        "category_id": "home_edu",
+        "category_name": "Home/Education Robots",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "arduino"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "145275555": {
+      "repo_id": 145275555,
+      "full_name": "gaoxiang12/slambook2",
+      "name": "slambook2",
+      "owner": "gaoxiang12",
+      "html_url": "https://github.com/gaoxiang12/slambook2",
+      "description": "edition 2 of the slambook",
+      "stars": 6459,
+      "forks": 2159,
+      "open_issues": 206,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2018-08-19T05:21:13Z",
+      "updated_at": "2026-04-23T08:26:20Z",
+      "pushed_at": "2024-12-27T07:33:49Z",
+      "license": "MIT",
+      "homepage": null,
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 55.0,
+      "key_sentences": [
+        "edition 2 of the slambook"
+      ],
+      "category": {
+        "category_id": "ai_brain",
+        "category_name": "AI / Robot Brain",
+        "confidence": 0.2,
+        "matched_keywords": [
+          "SLAM"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "170118596": {
+      "repo_id": 170118596,
+      "full_name": "amusi/AI-Job-Notes",
+      "name": "AI-Job-Notes",
+      "owner": "amusi",
+      "html_url": "https://github.com/amusi/AI-Job-Notes",
+      "description": "AI算法岗求职攻略（涵盖准备攻略、刷题指南、内推和AI公司清单等资料）",
+      "stars": 6071,
+      "forks": 669,
+      "open_issues": 7,
+      "language": null,
+      "topics": [
+        "algorithms",
+        "artificial-intelligence",
+        "computer-vision",
+        "deep-learning",
+        "image-processing",
+        "jobs",
+        "machine-learning",
+        "natural-language-processing",
+        "opencv",
+        "resume",
+        "slam"
+      ],
+      "created_at": "2019-02-11T11:37:17Z",
+      "updated_at": "2026-04-22T16:06:49Z",
+      "pushed_at": "2025-06-05T05:50:01Z",
+      "license": null,
+      "homepage": null,
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "ml_framework": [
+          "OpenCV"
+        ]
+      },
+      "activity_score": 45.0,
+      "key_sentences": [
+        "AI算法岗求职攻略（涵盖准备攻略、刷题指南、内推和AI公司清单等资料）"
+      ],
+      "category": {
+        "category_id": "ai_brain",
+        "category_name": "AI / Robot Brain",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "SLAM"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "52909975": {
+      "repo_id": 52909975,
+      "full_name": "PlotJuggler/PlotJuggler",
+      "name": "PlotJuggler",
+      "owner": "PlotJuggler",
+      "html_url": "https://github.com/PlotJuggler/PlotJuggler",
+      "description": "The Time Series Visualization Tool that you deserve.",
+      "stars": 5850,
+      "forks": 781,
+      "open_issues": 131,
+      "language": "C++",
+      "topics": [
+        "chart",
+        "csv",
+        "labstreaminglayer",
+        "lua",
+        "mqtt",
+        "plot",
+        "px4",
+        "qt5",
+        "ros",
+        "rosbag",
+        "time-series",
+        "ulog",
+        "visualize-data"
+      ],
+      "created_at": "2016-03-01T21:05:42Z",
+      "updated_at": "2026-04-23T08:07:49Z",
+      "pushed_at": "2026-04-22T23:20:33Z",
+      "license": "MPL-2.0",
+      "homepage": "https://www.plotjuggler.io",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "ros": [
+          "ROS",
+          "ros"
+        ]
+      },
+      "activity_score": 75.0,
+      "key_sentences": [
+        "The Time Series Visualization Tool that you deserve."
+      ],
+      "category": {
+        "category_id": "tools_sim",
+        "category_name": "Tools/Simulation",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "ROS"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "31285942": {
+      "repo_id": 31285942,
+      "full_name": "ros2/ros2",
+      "name": "ros2",
+      "owner": "ros2",
+      "html_url": "https://github.com/ros2/ros2",
+      "description": "The Robot Operating System, is a meta operating system for robots.",
+      "stars": 5386,
+      "forks": 891,
+      "open_issues": 160,
+      "language": null,
+      "topics": [],
+      "created_at": "2015-02-24T22:46:55Z",
+      "updated_at": "2026-04-23T08:42:57Z",
+      "pushed_at": "2026-04-21T07:44:06Z",
+      "license": null,
+      "homepage": "https://docs.ros.org",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 75.0,
+      "key_sentences": [
+        "The Robot Operating System, is a meta operating system for robots."
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "318972528": {
+      "repo_id": 318972528,
+      "full_name": "rosedblabs/rosedb",
+      "name": "rosedb",
+      "owner": "rosedblabs",
+      "html_url": "https://github.com/rosedblabs/rosedb",
+      "description": "Lightweight, fast and reliable key/value storage engine based on Bitcask.",
+      "stars": 4882,
+      "forks": 646,
+      "open_issues": 6,
+      "language": "Go",
+      "topics": [
+        "data-structures",
+        "database",
+        "embedded",
+        "go",
+        "golang",
+        "key-value",
+        "kv-store",
+        "rosedb",
+        "throughput"
+      ],
+      "created_at": "2020-12-06T07:02:48Z",
+      "updated_at": "2026-04-22T07:50:40Z",
+      "pushed_at": "2026-02-10T03:41:42Z",
+      "license": "Apache-2.0",
+      "homepage": "https://rosedblabs.github.io",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {
+        "ros": [
+          "ROS",
+          "ros"
+        ]
+      },
+      "activity_score": 55.0,
+      "key_sentences": [
+        "Lightweight, fast and reliable key/value storage engine based on Bitcask."
+      ],
+      "category": {
+        "category_id": "fallback",
+        "category_name": "Others",
+        "confidence": 0.0,
+        "matched_keywords": []
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    },
+    "276269866": {
+      "repo_id": 276269866,
+      "full_name": "TixiaoShan/LIO-SAM",
+      "name": "LIO-SAM",
+      "owner": "TixiaoShan",
+      "html_url": "https://github.com/TixiaoShan/LIO-SAM",
+      "description": "LIO-SAM: Tightly-coupled Lidar Inertial Odometry via Smoothing and Mapping",
+      "stars": 4701,
+      "forks": 1481,
+      "open_issues": 179,
+      "language": "C++",
+      "topics": [
+        "3d-mapping",
+        "lidar-inertial",
+        "lidar-odometry",
+        "lidar-slam",
+        "loam-velodyne",
+        "ouster",
+        "ouster-slam",
+        "slam",
+        "velodyne",
+        "velodyne-slam"
+      ],
+      "created_at": "2020-07-01T03:44:07Z",
+      "updated_at": "2026-04-23T06:41:43Z",
+      "pushed_at": "2025-02-14T10:05:51Z",
+      "license": "BSD-3-Clause",
+      "homepage": "",
+      "readme_length": 0,
+      "has_installation_guide": false,
+      "has_demo": false,
+      "detected_tech": {},
+      "activity_score": 55.0,
+      "key_sentences": [
+        "LIO-SAM: Tightly-coupled Lidar Inertial Odometry via Smoothing and Mapping"
+      ],
+      "category": {
+        "category_id": "ai_brain",
+        "category_name": "AI / Robot Brain",
+        "confidence": 0.4,
+        "matched_keywords": [
+          "SLAM"
+        ]
+      },
+      "first_seen": "2026-04-23T10:22:05.552047",
+      "last_seen": "2026-04-23T10:26:22.946905"
+    }
+  },
+  "last_updated": "2026-04-23 10:26 UTC",
+  "theme_id": "robotics",
+  "project_count": 40
+}
