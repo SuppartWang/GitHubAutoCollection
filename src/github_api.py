@@ -52,7 +52,7 @@ class GitHubAPI:
                 response = self.session.request(method, url, **kwargs)
                 self._handle_rate_limit(response)
 
-                if response.status_code == 200:
+                if response.status_code in (200, 201):
                     return response.json()
                 elif response.status_code == 404:
                     print(f"⚠️ 404 Not Found: {url}")
